@@ -15,4 +15,8 @@ mongoose.connect(process.env.MONGO_URI)
 
 app.get('/', (req, res) => res.send("Clothing Store API Running"));
 
+app.get('/test', (req, res) => {
+    res.send("The backend is alive and talking to the database!");
+});
+
 app.listen(PORT, () => console.log(`Server started on port ${PORT}`));
